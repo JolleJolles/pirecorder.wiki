@@ -1,8 +1,7 @@
 <small>Copyright (c) 2018 - 2019 Jolle Jolles<br/>
 Last updated: 7 Nov 2019</small>
 
-<h2>Install OpenCV for Python on Mac, Ubuntu and Raspberry Pi</h2>
-Installing [OpenCV](https://opencv.org) has never been easy and always required a lot of careful usage of the command line to build from source. This was especially painful when working with a Raspberry Pi as building and installing OpenCV took a lot of time on the RPi, especially on the older models. Luckily this has changed very recently as it is now possible to [install OpenCV with pip](https://pypi.org/project/opencv-python)!
+Installing [OpenCV](https://opencv.org) has never been easy and always required a lot of careful usage of the command line to build from source. This was especially painful when working with a Raspberry Pi as building and installing OpenCV took a lot of time on the RPi, especially on the older models. Luckily this has changed very recently as it is now possible to [install OpenCV with pip](https://pypi.org/project/opencv-python) !
 
 Below I guide you through the basic steps that I think are necessary to get opencv to work nicely on Mac, Ubuntu and Raspberry Pi. If you want more background information, see the [excellent article](https://www.pyimagesearch.com/2018/09/19/pip-install-opencv/) by Adrian Rosebrock from [PyImageSearch.com](http://PyImageSearch.com).
 
