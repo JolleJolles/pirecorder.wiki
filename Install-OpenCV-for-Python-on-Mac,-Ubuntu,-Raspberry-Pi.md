@@ -1,5 +1,5 @@
 <small>Copyright (c) 2018 - 2019 Jolle Jolles<br/>
-Last updated: 7 Nov 2019</small>
+Last updated: 13 Nov 2019</small>
 
 Installing [OpenCV](https://opencv.org) has never been easy and always required a lot of careful usage of the command line to build from source. This was especially painful when working with a Raspberry Pi as building and installing OpenCV took a lot of time on the RPi, especially on the older models. Luckily this has changed very recently as it is now possible to [install OpenCV with pip](https://pypi.org/project/opencv-python) !
 
@@ -33,6 +33,12 @@ Finally, we can enter a wonderfully simple command to install OpenCV:
 
 `sudo pip install opencv-contrib-python`
 
+If you get an error message such as <em>Could not find a version that satisfies the requirement opencv-contrib-python (from versions: ) No matching distribution found for opencv-contrib-python</em>, try the alternative to use apt-get instead of pip:
+
+```
+sudo apt-get install python-opencv
+```
+
 For those of you also used to installing OpenCV manually I am sure you will be as happy as I am! Now let's just make sure that OpenCV is working. Open a terminal window and enter `python3` to start Python. Now to make sure you have installed OpenCV correctly enter:
 
 ```
@@ -53,9 +59,3 @@ Type "help", "copyright", "credits" or "license" for more information.
 ```
 
 You are done!
-
-<strong>Update 1:</strong> If you are using Python 2.7 and get an error message such as <em>Could not find a version that satisfies the requirement opencv-contrib-python (from versions: ) No matching distribution found for opencv-contrib-python</em>, a quick solution is to not use pip but apt-get instead:
-
-```
-sudo apt-get install python-opencv
-```
