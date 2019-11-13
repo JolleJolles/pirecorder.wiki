@@ -26,17 +26,23 @@ Now install the prerequisites:
 ```
 sudo apt-get install libhdf5-dev libhdf5-serial-dev
 sudo apt-get install libqtwebkit4 libqt4-test
-sudo apt-get install libatlas-base-dev libjasper-dev libqtgui4 python3-pyqt5
+sudo apt-get install libatlas-base-dev libatlas3-base libjasper-dev libqtgui4 python3-pyqt5
 ```
 
-Finally, we can enter a wonderfully simple command to install OpenCV:
+Finally, we can enter install OpenCV with the command:
 
-`sudo pip install opencv-contrib-python`
+`pip install opencv-contrib-python`
 
 If you get an error message such as <em>Could not find a version that satisfies the requirement opencv-contrib-python (from versions: ) No matching distribution found for opencv-contrib-python</em>, try the alternative to use apt-get instead of pip:
 
 ```
 sudo apt-get install python-opencv
+```
+
+If you still get an error when importing opencv in python like `undefined symbol: __atomic_fetch_add_8`, then run python with the following command (rather than the standard `python3`:
+
+```
+LD_PRELOAD=/usr/lib/arm-linux-gnueabihf/libatomic.so.1 python3
 ```
 
 For those of you also used to installing OpenCV manually I am sure you will be as happy as I am! Now let's just make sure that OpenCV is working. Open a terminal window and enter `python3` to start Python. Now to make sure you have installed OpenCV correctly enter:
