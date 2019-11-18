@@ -1,5 +1,4 @@
-<small>Copyright (c) 2018 - 2019 Jolle Jolles<br/>
-Last updated: 14 Nov 2019</small>
+_Last updated: 14 Nov 2019_
 
 Installing [OpenCV](https://opencv.org) has never been easy and always required a lot of careful usage of the command line to build from source. This was especially painful when working with a Raspberry Pi as building and installing OpenCV took a lot of time on the RPi, especially on the older models. Luckily this has changed very recently as it is now possible to [install OpenCV with pip](https://pypi.org/project/opencv-python) !
 
