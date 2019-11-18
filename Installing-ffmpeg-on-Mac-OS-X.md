@@ -1,4 +1,4 @@
-<small>Last updated: 18 Nov 2019</small>
+_Last updated: 18 Nov 2019_
 
 FFmpeg is a great program that you can run from the command line to help convert more or less any media format. This short tutorial will help you install ffmpeg on Mac.
 
