@@ -1,4 +1,4 @@
-_Last updated: 18 Nov 2019_
+_Last updated: 24 Feb 2020_
 
 The [Raspberry Pi](https://www.raspberrypi.org) is a fantastic little computer for recording video. For about €50,- you can record in HD with full customizability and for as long as you want or have storage for. However, one issue is that the `.h264` format it records in is hard to work with. It is therefore often important to convert videos to widely applicable formats like `.mp4` to be able to view them properly and get the right meta information. For this I recommend the program `FFmpeg`.
 
@@ -6,7 +6,7 @@ Installing [ffmpeg](https://www.ffmpeg.org) on a Raspberry Pi is not as simple a
 
 #### Install h264 library
 Open a terminal window on the raspberrypi (or via SSH connection) and type in the following commands:
-Download h264 library: `git clone --depth 1 http://git.videolan.org/git/x264`
+Download h264 library: `git clone --depth 1 https://code.videolan.org/videolan/x264.git`
 Change directory to the x264 folder: `cd x264`
 Configure installation: `./configure --host=arm-unknown-linux-gnueabi --enable-static --disable-opencl`
 Create the installation: `make -j4`
