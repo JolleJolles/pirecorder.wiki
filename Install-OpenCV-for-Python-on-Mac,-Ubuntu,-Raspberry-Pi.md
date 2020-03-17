@@ -38,7 +38,7 @@ If you get an error message such as <em>Could not find a version that satisfies 
 sudo apt-get install python-opencv
 ```
 
-If you get an error when importing opencv in python like `undefined symbol: __atomic_fetch_add_8`, then run python either with the following command (rather than the standard `python3`): `LD_PRELOAD=/usr/lib/arm-linux-gnueabihf/libatomic.so.1 python3` or install opencv version < 4.0: `pip install opencv-contrib-python==3.4.3.18`.
+If you get an error when importing opencv in python like `undefined symbol: __atomic_fetch_add_8`, then run python either with the following command (rather than the standard `python3`): `LD_PRELOAD=/usr/lib/arm-linux-gnueabihf/libatomic.so.1 python3` or install an earlier opencv version that does work: `pip install opencv-contrib-python==4.1.0.25`.
 
 For those of you also used to installing OpenCV manually I am sure you will be as happy as I am! Now let's just make sure that OpenCV is working. Open a terminal window and enter `python3` to start Python. Now to make sure you have installed OpenCV correctly enter:
 
