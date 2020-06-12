@@ -1,5 +1,3 @@
-_Last updated: 18 Nov 2019_
-
 FFmpeg is a great program that you can run from the command line to help convert more or less any media format. This short tutorial will help you install ffmpeg on Mac.
 
 The easiest way to install ffmpeg is to use <a href="https://brew.sh">HomeBrew</a> a package manager for Mac. If you don’t have homebrew installed on your mac already, run the following command using terminal:
