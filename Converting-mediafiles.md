@@ -1,15 +1,17 @@
-`pirecorder` comes with a special `Convert()` class that facilitates the converting of recorded media. This article explains in detail the different functionalities of this class. Concise documentation is also available directly from python (`print(pirecorder.Convert.__doc__)`). The key functionality of the `Convert` class is to easily convert a whole directory of media files while optimally using the multiple cores of the computer. When pirecorder is installed, the converter class can also run simply directly from the command line using the `convert` command, which is explained further at the bottom of this article. As dependencies for conversion either `ffmpeg` or `opencv` are used, depending on the options selected. Therefore  make sure these are installed. You can follow my installation guides for ffmpeg [here](https://github.com/JolleJolles/pirecorder/wiki/Installing-ffmpeg-on-Raspberry-Pi-with-h264-support) and opencv [here](https://github.com/JolleJolles/pirecorder/wiki/Install-OpenCV-for-Python-on-Mac,-Ubuntu,-Raspberry-Pi).
+`pirecorder` comes with a special `Convert()` class that facilitates the converting of recorded media. This article explains in detail the different functionalities of this class. Concise documentation is also available directly from python (`print(pirecorder.Convert.__doc__)`). 
+
+The key functionality of the `Convert` class is to easily convert a whole directory of media files while optimally using the multiple cores of the computer. When pirecorder is installed, the converter class can also run simply directly from the command line using the `convert` command, which is explained further at the bottom of this article. As dependencies for conversion either `ffmpeg` or `opencv` are used, depending on the options selected. Therefore  make sure these are installed. You can follow my installation guides for ffmpeg [here](https://github.com/JolleJolles/pirecorder/wiki/Installing-ffmpeg-on-Raspberry-Pi-with-h264-support) and opencv [here](https://github.com/JolleJolles/pirecorder/wiki/Install-OpenCV-for-Python-on-Mac,-Ubuntu,-Raspberry-Pi).
 
 **Convert a directory of videos**
 
-To run Convert, simply import `pirecorder` and provide the directory where the media files are located (`indir`), (by default it will look for `type=".h264"`) and where you want to store them (`outdir`). This conversion is very fast. For example, to convert all videos in a folder called `videos` and store them in a nested folder called `converted` run:
+To run Convert, simply import `pirecorder` and provide the directory where the media files are located (`indir`), and where you want to store them (`outdir`). This conversion is very fast. By default it will look for files with filetype is ",h264", which can be changed with the `type` parameter. As an example, to convert all videos in a folder called `videos` and store them in a nested folder called `converted` run:
 
 ```
 import pirecorder
 pirecorded.Convert(indir = "videos", outdir = "videos/converted")
 ```
 
-If the outdir does not exist it will be automatically created. By default, videos that are converted will not be overwritten (`overwrite=False`). Therefore, if some or all videos in the `indir` are already converted it will skip those automatically. 
+If the outdir does not exist it will be automatically created. By default, videos that are converted will not be overwritten (`overwrite` parameter `False`). Therefore, if some or all videos in the `indir` are already converted it will skip those automatically. 
 
 **Continuously monitor a folder for new files**
 
