@@ -4,19 +4,19 @@ The [Raspberry Pi](https://www.raspberrypi.org) is great for recording video. On
 
 #### Install h264 library
 Open a terminal window on the raspberrypi (or via SSH connection) and type in the following commands:
-Download h264 library: `git clone --depth 1 https://code.videolan.org/videolan/x264`
-Change directory to the x264 folder: `cd x264`
-Configure installation: `./configure --host=arm-unknown-linux-gnueabi --enable-static --disable-opencl`
-Create the installation: `make -j4`
-Install h264 library on your system: `sudo make install`
+* Download h264 library: `git clone --depth 1 https://code.videolan.org/videolan/x264`
+* Change directory to the x264 folder: `cd x264`
+* Configure installation: `./configure --host=arm-unknown-linux-gnueabi --enable-static --disable-opencl`
+* Create the installation: `make -j4`
+* Install h264 library on your system: `sudo make install`
 
 #### Install ffmpeg with h264
-Change to home directory: `cd ~`
-Download ffmpeg: `git clone git://source.ffmpeg.org/ffmpeg --depth=1`
-Change to ffmpeg directory: `cd ffmpg`
-Configure installation: `./configure --arch=armel --target-os=linux --enable-gpl --enable-libx264 --enable-nonfree`
-Make the installation: `make -j4`. *Note this step may take a long time!*
-Now finally run the installation: `sudo make install`
+* Change to home directory: `cd ~`
+* Download ffmpeg: `git clone git://source.ffmpeg.org/ffmpeg --depth=1`
+* Change to ffmpeg directory: `cd ffmpg`
+* Configure installation: `./configure --arch=armel --target-os=linux --enable-gpl --enable-libx264 --enable-nonfree`
+* Make the installation: `make -j4`. *Note this step may take a long time!*
+* Now finally run the installation: `sudo make install`
 
 There are many options available and many other ways to convert h264 videos with ffmpeg, but this command is the quickest of all methods that I tested.
 
