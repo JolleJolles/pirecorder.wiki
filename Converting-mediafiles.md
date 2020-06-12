@@ -19,13 +19,17 @@ With `Convert` it is also possible to continuously monitor a folder for new file
 
 **Convert images to video**
 
-Using the `Convert` class it is also easy to convert a directory of images to video. For this you need to set `type` parameter to the image format you use and set the `imgfps` parameter to set the desired framerate of the video. 
+Using the `Convert` class it is also easy to convert a directory of images to video. For this you need to set the `type` parameter to the image format you use and set the `imgfps` parameter to set the desired framerate of the video. 
 
-`pirecorded.Convert(indir = "media/vidimages", outdir = "media", type = ".png", imgfps = 10)`
+```
+pirecorded.Convert(indir = "media/vidimages", outdir = "media", type = ".png", imgfps = 10)
+```
 
 To then for example change the framerate to 30fps, simple run:
 
-`pirecorded.Convert(indir = "media/vidimages", outdir = "media", type = ".png", imgfps = 30, overwrite = True)`
+```
+pirecorded.Convert(indir = "media/vidimages", outdir = "media", type = ".png", imgfps = 30, overwrite = True)
+```
 
 To convert a folder of image folders, you can use the `listfiles` function from my [pythutils package](https://github.com/JolleJolles/pythutils) (automatically installed with `pirecorder) as follows:
 
@@ -49,24 +53,11 @@ By default the original videos are not deleted. If you want this to be done auto
 
 **Display frame number**
 
-To display the frame number on the top-left corner of each frame, simply add `withframe=True`. The conversion will now be a bit slower as it will go through each frame to draw the frame number.
+To display the frame number on the top-left corner of each frame, simply add `withframe=True`. The conversion will now be a bit slower as it will go through each frame to draw the frame number, but due to the pooling should still work fine.
 
 **Resize the video**
 
 By default the generated media will have the same dimensions as the originals. However, these dimensions can both be increased and decreased, such as when wanting to reduce the file size. To change the dimensions use the `resizeval` parameter, which defaults to 1 to keep the same size. For example, to create a video with half the dimensions of the originals use `resizeval=0.5`.
-
-    imgfps : int, default = 25
-        Framerate for conversion of images to video
-    sleeptime : 2, default = None
-        Time in seconds between subsequent checks of file folder. No only check
-        once use default
-    """
-
-    def __init__(self, indir="", outdir="", type=".h264", withframe=False,
-                 overwrite=False, delete=False, pools=4, resizeval=1, fps=None,
-                 imgfps=25, internal=False, sleeptime=None, interrupt=True):
-
-
 **Use directly from the command line**
 
 When pirecorder is installed it is possible to use the pirecorder convert functionality directly from the command line using the `convert` command. This makes it even easier to help you convert your media. You can use the same parameters as when running the `Convert` command in python, e.g.:
