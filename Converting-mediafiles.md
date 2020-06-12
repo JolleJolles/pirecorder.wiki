@@ -34,7 +34,7 @@ pirecorded.Convert(indir = "media/vidimages", outdir = "media", type = ".png", i
 To convert a folder of image folders, you can use the `listfiles` function from my [pythutils package](https://github.com/JolleJolles/pythutils) (automatically installed with `pirecorder) as follows:
 
 ```
-imagedirs = listfiles("/Users/jollejolles/thismacfiles/vidtests", "dir", keepdir = True)
+imagedirs = listfiles("parentdir", "dir", keepdir = True)
 for imagedir in imagedirs:
     Convert(indir=imagedir, outdir="converted", type=".png", interrupt = False)
 ```
