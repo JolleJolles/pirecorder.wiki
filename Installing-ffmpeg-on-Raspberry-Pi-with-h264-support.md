@@ -1,5 +1,3 @@
-_Last updated: 12 Jun 2020_
-
 The [Raspberry Pi](https://www.raspberrypi.org) is great for recording video. One issue however is that the `.h264` container it records in is hard to work with. It is therefore often desirable to convert videos to widely applicable formats like `.mp4` to be able to view them properly and get the right meta information. For this I recommend the program `FFmpeg`. Installing [ffmpeg](https://www.ffmpeg.org) on a Raspberry Pi is not as simple as downloading an executable from the command line, but it is also not too difficult. Here are the steps:
 
 #### Install h264 library
