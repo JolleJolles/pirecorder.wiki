@@ -1,4 +1,6 @@
-Okay so you got your raspberry pi up and running and fully setup (if not, follow the previous guide [here](https://github.com/JolleJolles/pirecorder/wiki/Setting-up-your-Raspberry-Pi)). Let's now install `pirecorder`. The simple explanation is `pip install pirecorder`! A more detailed explanation can be found below:
+Okay so you got your raspberry pi up and running and fully setup (if not, follow the previous guide [here](https://github.com/JolleJolles/pirecorder/wiki/Setting-up-your-Raspberry-Pi)). Let's now install `pirecorder`. 
+
+The simple explanation is `pip install pirecorder`! A more detailed explanation can be found below:
 
 **1. Create a virtual environment**
 
@@ -49,7 +51,7 @@ If you plan on using the converter functionality then you will additionally need
 You should now be fully set up and have pirecorder working. To test it, open a terminal window and type in `python3` to enter python, and then import the pirecorder module:
 
 ```python
-import pirecorder"
+import pirecorder
 ```
 
 If you don't get any message, pirecorder is installed succesfully.
@@ -58,14 +60,17 @@ If you don't get any message, pirecorder is installed succesfully.
 
 The main functionality of the pirecorder package is the PiRecorder class (`pirecorder.PiRecorder()`). The first time `PiRecorder` is run, it will create a `setup` directory in the user's home directory with the default configuration file that will be used as the basis for future recordings. To initiate the PiRecorder class simply enter:
 
-    `Rec = pirecorder.PiRecorder()`
+```python
+Rec = pirecorder.PiRecorder()
+```
 
-    Remember that the Recorder functionality is a class instance and therefore needs to be stored as a variable. Above we used the variable name `Rec`, but any variable is fine as long as you are consistent in using it.
+Remember that the PiRecorder functionality is a class instance and therefore needs to be stored as a variable. Above we used the variable name `Rec`, but any variable is fine as long as you are consistent in using it.
 
 To make it is easy to see what recordings you did back in time, all commands and output created with the PiRecorder instance will be stored in a log file in the setup directory with a date and time stamp (default location: `~/setup/pirecorder.log`). 
 
 The PiRecorder class comes with detailed documentation, which can be easily called from within Python with `print(Rec.__doc__)` (or the variable name you chose). It is displayed below in full.
 
+**PiRecorder documentation**
 ```
 Recorder class for setting up the rpi for controlled image & video recording
 
