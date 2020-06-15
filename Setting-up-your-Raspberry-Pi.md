@@ -57,7 +57,7 @@ mkvirtualenv NAME
 where NAME is the name you want to give to your virtual environment. Each virtual environment will have their own install python packages, which can be checked with `pip freeze`.
 
 **Install pirecorder and dependencies**
-It is very easy to install pirecorder with pip. First of all, make sure you are in the desired virtual environment, if you have one (`workon YOURVIRTUALENV`). Then simply enter:
+It is very easy to install pirecorder with pip. First of all, make sure you are in the desired virtual environment, if you have one (e.g. `workon MYENV`). Then simply enter:
 
 ```
 pip install pirecorder
