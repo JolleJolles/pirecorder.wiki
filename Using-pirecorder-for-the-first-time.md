@@ -4,7 +4,7 @@
 
     `Rec = pirecorder.PiRecorder()`
 
-Remember that the Recorder functionality is a class instance and therefore needs to be stored as a variable. Above we used the variable name `Rec`, but any variable is fine as long as you are consistent in using it.
+    Remember that the Recorder functionality is a class instance and therefore needs to be stored as a variable. Above we used the variable name `Rec`, but any variable is fine as long as you are consistent in using it.
 
 3. To make it is easy to see what recordings you did back in time, all commands and output created with the Recorder instance will be stored in a log file (`~/setup/pirecorder.log`) in the setup directory with a timestamp. 
 
