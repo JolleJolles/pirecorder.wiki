@@ -1,6 +1,7 @@
 The below steps will guide you through setting up your raspberry pi to get `pirecorder` up and running. In most user cases, this should only be a few minutes of work, but extra detail is provided for complete beginners.
 
 This guide presumes you have a raspberry pi with working version of Raspbian that is powered on with direct access (screen+keyboard+mouse) or VNC. SSH is also an option but then no direct view of the camera is possible, so is only recommended after initial setting up and calibration of the camera.
+
 **Update your raspberry pi**
 
 Let's first make sure that your raspberry pi is fully up to date. Open a terminal window and enter:
