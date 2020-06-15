@@ -1,0 +1,1 @@
+The next step is to get the camera in optimal position for sharp and rightly positioned recordings. This is where the picamera `Calibrate` class comes in. 
