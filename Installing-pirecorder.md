@@ -1,4 +1,4 @@
-Okay so you got your raspberry pi up and running and fully setup (if not, follow the previous guide [here](https://github.com/JolleJolles/pirecorder/wiki/Setting-up-your-Raspberry-Pi)). Let's now install pirecorder.
+Okay so you got your raspberry pi up and running and fully setup (if not, follow the previous guide [here](https://github.com/JolleJolles/pirecorder/wiki/Setting-up-your-Raspberry-Pi)). Let's now install `pirecorder`. The simple explanation is `pip install pirecorder`! A more detailed explanation can be found below:
 
 **1. Create a virtual environment**
 
