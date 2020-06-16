@@ -2,7 +2,7 @@ Okay so you got your raspberry pi up and running and fully setup (if not, follow
 
 The simple explanation is `pip install pirecorder`! A more detailed explanation can be found below:
 
-**1. Create a virtual environment**
+##1. Create a virtual environment
 
 When you start working with Python, it is great practice to create isolated Python environments to work on your specific projects. The standard python environment is used by a large number of system scripts and therefore best to leave alone. I therefore strongly suggest to start by creating a virtual python environment and install pirecorder there.  
 
@@ -37,7 +37,8 @@ mkvirtualenv NAME
 
 where NAME is the name you want to give to your virtual environment. Each virtual environment will have their own install python packages, which can be checked with `pip freeze`.
 
-**2. Install pirecorder and dependencies**
+##2. Install pirecorder and dependencies
+
 It is very easy to install pirecorder with pip. First of all, make sure you are in the desired virtual environment, if you have one (e.g. `workon MYENV`). Then simply enter:
 
 ```
@@ -56,7 +57,7 @@ import pirecorder
 
 If you don't get any message, pirecorder is installed succesfully.
 
-**3. Run pirecorder for the first time**
+##3. Run pirecorder for the first time
 
 The main functionality of the pirecorder package is the PiRecorder class (`pirecorder.PiRecorder()`). The first time `PiRecorder` is run, it will create a `setup` directory in the user's home directory with the default configuration file that will be used as the basis for future recordings. To initiate the PiRecorder class simply enter:
 
